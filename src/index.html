@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noto - Notes App</title>
+
+    <!-- Ambil font sama ikon dari CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Poller+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <loading-indicator></loading-indicator>
+    <!-- Header dan navbar -->
+    <app-bar></app-bar>
+
+    <main>
+      <!-- Welcome section di atas -->
+      <section class="bagian-pembuka">
+        <h2>Selamat Datang di Noto</h2>
+        <p>
+          Aplikasi catatan yang membantu Anda mengorganisir ide dan pemikiran
+          dengan mudah dan elegan.
+        </p>
+      </section>
+
+      <!-- Tampilan list catatan dan arsip -->
+      <div class="wadah-konten aktif" id="halaman-daftar">
+        <div class="wadah-catatan" id="wadah-catatan"></div>
+      </div>
+
+      <!-- Tampilan form buat catatan baru -->
+      <div class="wadah-konten" id="halaman-tambah">
+        <form-catatan judul-halaman="Buat Catatan Baru Anda"></form-catatan>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <app-footer></app-footer>
+  </body>
+</html>
